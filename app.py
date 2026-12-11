@@ -33,22 +33,23 @@ class Handler(BaseHTTPRequestHandler):
     for x in r['players']:
      if x['submitted'] is None: x['submitted']=r['start']+DURATION
    if player: player['joined']=True
-       if action=='test_submit':
+   if action=='test_submit':
     assert player is not None and r['start'] is None,'Test indisponible'
     assert p.get('answer') in (0,1,2),'Choisissez une réponse'
     player['test_done']=True
     player['test_answer']=p['answer']
    if action=='start':
-    assert admin and r['start'] is None and all(x['joined'] for x in r['players']),'Deux candidats doivent être connectés'; r['start']=now
+    assert admin and r['start'] is None and all(x.get('test_done',False) for x in r['players']),'Les deux candidats doivent valider le test'; r['start']=now
    if action in ('save','submit'):
     assert player is not None and r['start'] and player['submitted'] is None,'Copie verrouillée ou examen non commencé'
     if action=='save':
      i=p['i']; a=p['answers']; assert type(i)==int and 0<=i<40 and isinstance(a,list) and all(type(j)==int and 0<=j<5 for j in a),'Réponse invalide'; player['answers'][str(i)]=sorted(set(a)); m=set(player['marks']); (m.add if p.get('mark') else m.discard)(i); player['marks']=sorted(m)
     else: player['submitted']=now
    c.execute('UPDATE rooms SET data=? WHERE code=?',(json.dumps(r),code)); finished=all(x['submitted'] is not None for x in r['players']); out={'title':r['title'],'start':r['start'],'remaining':max(0,int(r['start']+DURATION-now)) if r['start'] else DURATION,'finished':finished,'players':[{k:x[k] for k in ('name','joined','submitted')} for x in r['players']]}
+   out['players']=[dict(x,test_done=p.get('test_done',False)) for x,p in zip(out['players'],r['players'])]
    if admin: out['credentials']=[{k:x[k] for k in ('name','token')} for x in r['players']]
    if player:
-    out['me']={k:player[k] for k in ('name','answers','marks','submitted')}
+    out['me']=dict({k:player[k] for k in ('name','answers','marks','submitted')},test_done=player.get('test_done',False),test_answer=player.get('test_answer'))
     if r['start']: out['questions']=[{k:q[k] for k in ('question','options')} for q in r['questions']]
    if finished:
     maximum=sum(len(q['correct']) for q in r['questions']); results=[]
