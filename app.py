@@ -92,13 +92,15 @@ class Handler(BaseHTTPRequestHandler):
     if player: out['correction']=r['questions']
    return out
 if __name__=='__main__':
- if not KEY: raise SystemExit('Définir ADMIN_KEY avant de démarrer')
- if not DATABASE_URL: raise SystemExit('DATABASE_URL manquante : configurer Supabase dans Render')
- try:
- initialize()
- except Exception as e:
- print("Erreur PostgreSQL :", type(e).__name__, flush=True)
- print("Code SQL :", getattr(e, "sqlstate", None), flush=True)
- raise SystemExit("Echec de la connexion Supabase")
- print('Stockage PostgreSQL actif',flush=True)
- ThreadingHTTPServer(('0.0.0.0',int(os.environ.get('PORT','8000'))),Handler).serve_forever()
+    if not KEY:
+        raise SystemExit('ADMIN_KEY manquante')
+    if not DATABASE_URL:
+        raise SystemExit('DATABASE_URL manquante')
+    try:
+        initialize()
+    except Exception as e:
+        print("Erreur PostgreSQL :", type(e).__name__, flush=True)
+        print("Code SQL :", getattr(e, "sqlstate", None), flush=True)
+        raise SystemExit("Echec de la connexion Supabase")
+    print('Stockage PostgreSQL actif', flush=True)
+    ThreadingHTTPServer(('0.0.0.0', int(os.environ.get('PORT','8000'))), Handler).serve_forever()
