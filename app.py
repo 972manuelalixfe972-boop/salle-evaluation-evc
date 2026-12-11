@@ -16,7 +16,7 @@ class Handler(BaseHTTPRequestHandler):
  def sendj(self,x,status=200):
   b=json.dumps(x,ensure_ascii=False).encode(); self.send_response(status); self.send_header('Content-Type','application/json; charset=utf-8'); self.send_header('Cache-Control','no-store'); self.end_headers(); self.wfile.write(b)
  def do_GET(self):
-  if self.path!='/': self.sendj({'error':'Introuvable'},404); return
+  if self.path.split('?')[0] not in ('/', '/index.html', '/admin'): self.sendj({'error':'Introuvable'},404); return
   b=Path(__file__).with_name('index.html').read_bytes(); self.send_response(200); self.send_header('Content-Type','text/html; charset=utf-8'); self.end_headers(); self.wfile.write(b)
  def do_POST(self):
   try:
