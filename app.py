@@ -33,6 +33,11 @@ class Handler(BaseHTTPRequestHandler):
     for x in r['players']:
      if x['submitted'] is None: x['submitted']=r['start']+DURATION
    if player: player['joined']=True
+       if action=='test_submit':
+    assert player is not None and r['start'] is None,'Test indisponible'
+    assert p.get('answer') in (0,1,2),'Choisissez une réponse'
+    player['test_done']=True
+    player['test_answer']=p['answer']
    if action=='start':
     assert admin and r['start'] is None and all(x['joined'] for x in r['players']),'Deux candidats doivent être connectés'; r['start']=now
    if action in ('save','submit'):
