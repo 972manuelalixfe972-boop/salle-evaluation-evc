@@ -95,8 +95,10 @@ if __name__=='__main__':
  if not KEY: raise SystemExit('Définir ADMIN_KEY avant de démarrer')
  if not DATABASE_URL: raise SystemExit('DATABASE_URL manquante : configurer Supabase dans Render')
  try:
-  initialize()
- except Exception:
-  raise SystemExit('Connexion Supabase impossible : vérifier DATABASE_URL et le mot de passe')
+ initialize()
+ except Exception as e:
+ print("Erreur PostgreSQL :", type(e).__name__, flush=True)
+ print("Code SQL :", getattr(e, "sqlstate", None), flush=True)
+ raise SystemExit("Echec de la connexion Supabase")
  print('Stockage PostgreSQL actif',flush=True)
  ThreadingHTTPServer(('0.0.0.0',int(os.environ.get('PORT','8000'))),Handler).serve_forever()
