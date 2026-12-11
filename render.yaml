@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: salle-evaluation-evc
+    runtime: python
+    buildCommand: python -m py_compile app.py
+    startCommand: python app.py
+    envVars:
+      - key: ADMIN_KEY
+        generateValue: true

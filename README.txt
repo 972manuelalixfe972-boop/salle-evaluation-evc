@@ -1,0 +1,8 @@
+SALLE EVC — application Python autonome (aucune dépendance externe).
+1. Créer un nouveau dépôt GitHub et y déposer app.py, index.html, README.txt, render.yaml.
+2. Render : créer un Web Service Python, connecter le dépôt. Build command : python -m py_compile app.py ; Start command : python app.py.
+3. Environment : définir ADMIN_KEY avec un secret long et unique. Ne pas publier ce secret. PORT est fourni par Render.
+4. Ouvrir l’URL Render. Dans Administration saisir la clé, un code salle alphanumérique, les deux noms et importer le JSON. Distribuer à chacun son code individuel. Les candidats ouvrent la même URL, entrent code salle + code individuel. L’administrateur lance lorsque les deux sont connectés. Pour jouer aussi, utiliser un autre navigateur ou profil privé.
+5. Le serveur fixe une durée de 7200 secondes. La correction est masquée jusqu’aux deux remises ou à l’expiration. Les réponses sont conservées dans SQLite. Sur Render sans disque persistant, les données peuvent être perdues lors d’un redémarrage/déploiement. Pour conservation durable, ajouter un disque et DB_PATH=/var/data/exam.sqlite. Une seule instance serveur est prévue.
+Format JSON : tableau de 40 objets, chacun avec question (texte), options (5 textes), correct (indices 0 à 4), explanations (5 explications correspondantes). Exemple dans exemple-format.json, non utilisable comme examen entier.
+Barème de simulation : +1 par proposition exacte cochée, -0,25 par exacte oubliée, -0,50 par fausse cochée, plancher 0 par question, total divisé par nombre de propositions exactes puis multiplié par 20. La normalisation est une convention de simulation, pas une certification du barème officiel.
