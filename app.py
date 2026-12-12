@@ -61,8 +61,13 @@ class Handler(BaseHTTPRequestHandler):
     assert admin,'Clé administrateur incorrecte'; assert not row,'Code déjà utilisé'; qs=validate(p['questions']); r={'questions':qs,'title':str(p.get('title','Examen blanc EVC'))[:150],'start':None,'players':[{'name':str(name)[:80],'token':str(secrets.randbelow(90000000)+10000000),'answers':{},'marks':[],'submitted':None,'joined':False} for name in p['names']]}
     if len(r['players'])==2:
      while r['players'][0]['token']==r['players'][1]['token']: r['players'][1]['token']=str(secrets.randbelow(90000000)+10000000)
-    assert len(r['players'])==2 and all(x['name'].strip() for x in r['players']) and r['players'][0]['name']!=r['players'][1]['name'],'Deux noms distincts requis'; query(c,'INSERT INTO rooms VALUES(?,?)',(code,json.dumps(r))); return {'players':[{k:x[k] for k in ('name','token')} for x in r['players']]}
+    assert len(r['players']) in (1,2) and all(x['name'].strip() for x in r['players']) and len({x['name'] for x in r['players']})==len(r['players']),'Un ou deux noms distincts requis'; query(c,'INSERT INTO rooms VALUES(?,?)',(code,json.dumps(r))); return {'players':[{k:x[k] for k in ('name','token')} for x in r['players']]}
    assert row,'Salle inconnue'; r=json.loads(row[0]); now=time.time(); player=next((x for x in r['players'] if hmac.compare_digest(x['token'],str(p.get('token','')).strip().replace(' ','') if x['token'].isdigit() else str(p.get('token','')).strip())),None); assert admin or player is not None,'Accès refusé'
+   if action=='solo':
+    assert admin and r['start'] is None,'Modification réservée à une salle non commencée'
+    selected=[x for x in r['players'] if x['token']==str(p.get('keep_token',''))]
+    assert len(selected)==1,'Candidat introuvable'
+    r['players']=selected
    if r['start'] and now>=r['start']+DURATION:
     for x in r['players']:
      if x['submitted'] is None: x['submitted']=r['start']+DURATION
@@ -72,7 +77,7 @@ class Handler(BaseHTTPRequestHandler):
     assert type(p.get('answer')) is int and p['answer'] in (0,1,2),'Choisissez une réponse'
     player['test_done']=True; player['test_answer']=p['answer']
    if action=='start':
-    assert admin and r['start'] is None and all(x.get('test_done',False) for x in r['players']),'Les deux candidats doivent valider le test'; r['start']=now
+    assert (admin or (player is not None and len(r['players'])==1)) and r['start'] is None and all(x.get('test_done',False) for x in r['players']),'Tous les candidats doivent valider le test'; r['start']=now
    if action in ('save','submit'):
     assert player is not None and r['start'] and player['submitted'] is None,'Copie verrouillée ou examen non commencé'
     if action=='save':
@@ -92,15 +97,13 @@ class Handler(BaseHTTPRequestHandler):
     if player: out['correction']=r['questions']
    return out
 if __name__=='__main__':
-    if not KEY:
-        raise SystemExit('ADMIN_KEY manquante')
-    if not DATABASE_URL:
-        raise SystemExit('DATABASE_URL manquante')
-    try:
-        initialize()
-    except Exception as e:
-        print("Erreur PostgreSQL :", type(e).__name__, flush=True)
-        print("Code SQL :", getattr(e, "sqlstate", None), flush=True)
-        raise SystemExit("Echec de la connexion Supabase")
-    print('Stockage PostgreSQL actif', flush=True)
-    ThreadingHTTPServer(('0.0.0.0', int(os.environ.get('PORT','8000'))), Handler).serve_forever()
+ if not KEY: raise SystemExit('Définir ADMIN_KEY avant de démarrer')
+ if not DATABASE_URL: raise SystemExit('DATABASE_URL manquante : configurer Supabase dans Render')
+ try:
+  initialize()
+ except Exception as e:
+  print('Erreur PostgreSQL :',type(e).__name__,flush=True)
+  print('Code SQL :',getattr(e,'sqlstate',None),flush=True)
+  raise SystemExit('Echec de la connexion Supabase')
+ print('Stockage PostgreSQL actif',flush=True)
+ ThreadingHTTPServer(('0.0.0.0',int(os.environ.get('PORT','8000'))),Handler).serve_forever()
