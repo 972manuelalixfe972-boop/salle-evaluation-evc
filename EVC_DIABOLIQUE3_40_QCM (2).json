@@ -1,0 +1,867 @@
+[
+  {
+    "question": "Une femme de 83 ans présente une instabilité progressive, des difficultés à boutonner ses vêtements, une marche raide et des urgenturies. Réflexes des membres inférieurs vifs, signe de Hoffmann bilatéral, réflexes achilléens abolis dans un contexte diabétique. Quelle interprétation est la plus pertinente ?",
+    "options": [
+      "Un syndrome parkinsonien idiopathique est affirmé par la difficulté à boutonner.",
+      "Une polyneuropathie diabétique isolée explique l'ensemble du tableau.",
+      "Une atteinte cérébelleuse pure rend mieux compte de la spasticité.",
+      "Une hydrocéphalie à pression normale explique spécifiquement le signe de Hoffmann.",
+      "Une myélopathie cervicale compressive doit être recherchée malgré l'abolition des achilléens."
+    ],
+    "correct": [
+      4
+    ],
+    "explanations": [
+      "Ce signe est non spécifique et les signes pyramidaux ne sont pas typiques.",
+      "Elle peut expliquer l'aréflexie distale mais pas les signes pyramidaux des membres supérieurs.",
+      "La spasticité et l'hyperréflexie indiquent une atteinte des voies motrices centrales.",
+      "Elle peut provoquer des troubles de marche et sphinctériens mais les signes cervicomédullaires orientent autrement.",
+      "Une neuropathie périphérique peut masquer certains signes pyramidaux ; une IRM cervicale est pertinente."
+    ]
+  },
+  {
+    "question": "Un homme de 84 ans atteint d'un cancer avancé présente des accès douloureux brefs lors des transferts, malgré une douleur de fond contrôlée par opioïde. Il est somnolent au repos et insuffisant rénal. Quelles propositions sont exactes ?",
+    "options": [
+      "Une adaptation des mobilisations et une stratégie antalgique anticipatrice peuvent être discutées.",
+      "L'évolution de la fonction rénale peut imposer une réévaluation du choix et des doses d'opioïdes.",
+      "L'augmentation uniforme de la dose de fond constitue la meilleure réponse quel que soit le profil douloureux.",
+      "La somnolence rend impossible toute évaluation du rapport bénéfice-risque.",
+      "Il faut distinguer accès douloureux liés aux mobilisations et insuffisance du traitement de fond."
+    ],
+    "correct": [
+      0,
+      1,
+      4
+    ],
+    "explanations": [
+      "L'intervention peut être synchronisée avec les soins douloureux selon la pharmacocinétique et la tolérance.",
+      "Le risque d'accumulation dépend de la molécule et de ses métabolites.",
+      "Elle peut majorer la somnolence sans couvrir efficacement les accès brefs.",
+      "Elle constitue précisément un effet indésirable à surveiller et interpréter.",
+      "La temporalité et les facteurs déclenchants orientent l'ajustement."
+    ]
+  },
+  {
+    "question": "Une femme de 85 ans, hypertendue, présente un déclin cognitif progressif avec difficultés exécutives. IRM : hypersignaux confluents de substance blanche, lacunes thalamiques et atrophie hippocampique bilatérale. Quelles propositions sont exactes ?",
+    "options": [
+      "Les lacunes et hypersignaux doivent être confrontés au profil clinique et à leur topographie.",
+      "L'atrophie hippocampique prouve histologiquement une maladie d'Alzheimer.",
+      "L'absence de progression en paliers exclut une contribution des petits vaisseaux.",
+      "Une étiologie mixte vasculaire et neurodégénérative est possible.",
+      "Le contrôle des facteurs vasculaires devient sans intérêt en présence d'atrophie hippocampique."
+    ],
+    "correct": [
+      0,
+      3
+    ],
+    "explanations": [
+      "Une lésion radiologique ne prouve pas isolément sa responsabilité dans le déficit.",
+      "Elle n'est pas une preuve histologique ni un biomarqueur spécifique isolé.",
+      "La maladie des petits vaisseaux peut entraîner un déclin insidieux.",
+      "Les anomalies décrites peuvent correspondre à des processus coexistants.",
+      "La prévention des événements vasculaires reste pertinente, adaptée au terrain."
+    ]
+  },
+  {
+    "question": "Un homme de 82 ans présente depuis deux ans un parkinsonisme spontané, des fluctuations attentionnelles et des hallucinations visuelles détaillées. Sa perte d'autonomie cognitive a commencé simultanément au parkinsonisme. Quelles propositions sont exactes ?",
+    "options": [
+      "Une sensibilité sévère aux antipsychotiques est un risque à intégrer à la prescription.",
+      "Une démence à corps de Lewy est mieux soutenue qu'une démence sur maladie de Parkinson ancienne.",
+      "Un trouble du comportement en sommeil paradoxal serait un argument clinique supplémentaire.",
+      "La préservation initiale de la mémoire épisodique contredirait nécessairement le diagnostic.",
+      "Une diminution de fixation striatale au DAT-SPECT constituerait un biomarqueur indicatif dans ce contexte."
+    ],
+    "correct": [
+      0,
+      1,
+      2,
+      4
+    ],
+    "explanations": [
+      "Certains antagonistes dopaminergiques peuvent provoquer une aggravation majeure.",
+      "La convention temporelle d'un an privilégie la démence à corps de Lewy lorsque le déficit cognitif majeur précède ou accompagne le parkinsonisme.",
+      "Il fait partie des manifestations cardinales de la maladie à corps de Lewy.",
+      "Les fonctions attentionnelles, exécutives et visuospatiales peuvent être touchées précocement.",
+      "Ce résultat soutient le diagnostic sans être spécifique de toutes les causes de parkinsonisme atypique."
+    ]
+  },
+  {
+    "question": "Une patiente de 90 ans est atteinte d'une maladie grave et incurable. Elle est désormais incapable d'exprimer sa volonté ; ses directives anticipées refusent la ventilation invasive dans la situation médicale actuelle. Après évaluation, son fils demande au médecin d'ignorer ces directives. Quelles propositions sont exactes selon l'article L1111-11 du CSP ?",
+    "options": [
+      "Les directives anticipées applicables ont une force contraignante pour les décisions médicales.",
+      "Le médecin peut annuler les directives au motif de leur ancienneté indépendamment de leur contenu.",
+      "Une urgence vitale peut justifier une exception pendant le temps nécessaire à l'évaluation complète de la situation.",
+      "Un désaccord familial suffit à écarter des directives applicables.",
+      "Si le médecin considère les directives manifestement inappropriées ou non conformes à la situation, une procédure collégiale et une traçabilité sont nécessaires."
+    ],
+    "correct": [
+      0,
+      2,
+      4
+    ],
+    "explanations": [
+      "Le médecin doit les respecter en dehors des exceptions légales.",
+      "Elles sont révisables ou révocables par leur auteur ; l'ancienneté seule ne suffit pas. Réf. CSP L1111-11, version en vigueur depuis le 28/05/2026.",
+      "Il s'agit d'une exception temporaire prévue par la loi.",
+      "Le désaccord ne constitue pas un motif légal autonome.",
+      "La décision de ne pas les appliquer doit être encadrée et inscrite au dossier."
+    ]
+  },
+  {
+    "question": "Un homme de 87 ans traité pour polyarthrite rhumatoïde prend du méthotrexate hebdomadaire. Après introduction de cotrimoxazole et déshydratation, il développe mucite, neutropénie et thrombopénie. Quelles propositions sont exactes ?",
+    "options": [
+      "L'association au triméthoprime peut induire une toxicité antifolique additive.",
+      "L'acide folinique peut faire partie de la prise en charge spécialisée.",
+      "Une insuffisance rénale aiguë peut augmenter l'exposition au méthotrexate.",
+      "Un dosage plasmatique faible exclut une toxicité liée au méthotrexate à faible dose.",
+      "Une erreur de prise quotidienne au lieu d'hebdomadaire doit aussi être recherchée."
+    ],
+    "correct": [
+      0,
+      1,
+      2,
+      4
+    ],
+    "explanations": [
+      "Le triméthoprime inhibe le métabolisme des folates et peut majorer la myélotoxicité.",
+      "Il permet un sauvetage métabolique en contournant le bloc enzymatique.",
+      "L'élimination du méthotrexate est en grande partie rénale.",
+      "La corrélation concentration-toxicité est imparfaite dans ce contexte.",
+      "C'est une cause classique de toxicité grave, même si une interaction est déjà identifiée."
+    ]
+  },
+  {
+    "question": "Une femme de 86 ans pèse 63 kg pour 1,60 m. Son poids était de 65 kg il y a un mois et 68 kg six mois auparavant. Elle présente une pneumonie, des apports diminués de moitié depuis 9 jours, une albuminémie de 25 g/L et une force de préhension basse sans mesure de masse musculaire. Selon la HAS, quelle conclusion est la plus exacte à ce stade ?",
+    "options": [
+      "Une dénutrition modérée est établie par la perte de poids semestrielle.",
+      "Le diagnostic HAS n'est pas établi faute de critère phénotypique documenté ; le risque est important.",
+      "L'albumine doit être corrigée par la CRP pour obtenir le critère phénotypique.",
+      "Une dénutrition sévère est établie par la sarcopénie confirmée.",
+      "Une dénutrition sévère est établie par l'albumine et la pneumonie."
+    ],
+    "correct": [
+      1
+    ],
+    "explanations": [
+      "La perte est de 7,35 %, inférieure à 10 % sur six mois.",
+      "IMC 24,6, perte de 3,1 % en un mois et 7,4 % en six mois ; il faut poursuivre l'évaluation. Référence : HAS 2021.",
+      "Même corrigée, elle ne remplace pas le critère phénotypique.",
+      "Une force basse isolée ne confirme pas la sarcopénie.",
+      "L'albumine n'est pas un critère diagnostique, même en présence d'une agression."
+    ]
+  },
+  {
+    "question": "Une femme de 85 ans porte une insuffisance cardiaque stable et une hypothyroïdie traitée. Sous lévothyroxine, TSH 0,08 mUI/L confirmée, FT4 dans le haut de la norme. Elle présente une FA nouvelle et une fracture vertébrale récente. Quelles propositions sont exactes ?",
+    "options": [
+      "Le risque de FA et la fragilité osseuse renforcent l'intérêt d'une réévaluation de la posologie.",
+      "Une indication éventuelle de freinage de TSH et les interférences du dosage doivent être vérifiées.",
+      "La TSH supprimée impose d'augmenter la dose de lévothyroxine.",
+      "Une hyperthyroïdie infraclinique exogène est plausible.",
+      "Une FT4 normale suffit à démontrer l'absence de risque lié au traitement."
+    ],
+    "correct": [
+      0,
+      1,
+      3
+    ],
+    "explanations": [
+      "Une TSH durablement supprimée est associée à des risques cardiovasculaires et osseux chez le sujet âgé.",
+      "Le contexte oncologique thyroïdien et certaines prises, notamment de biotine, peuvent modifier l'interprétation.",
+      "Dans une hypothyroïdie primaire, ce résultat oriente plutôt vers un excès de substitution.",
+      "TSH supprimée avec hormones libres normales sous lévothyroxine évoque un traitement substitutif excessif, hors indication spécifique de freinage.",
+      "L'hyperthyroïdie infraclinique n'est pas nécessairement bénigne chez une personne âgée."
+    ]
+  },
+  {
+    "question": "Un homme de 85 ans présente retrait social, ralentissement et manque d'initiative après AVC sous-cortical. Il nie tristesse et culpabilité, éprouve du plaisir lorsqu'il est stimulé, mais n'initie aucune activité. Quelles propositions sont exactes ?",
+    "options": [
+      "L'absence de tristesse exprimée exclut toute dépression chez une personne âgée.",
+      "Le manque d'initiative suffit à établir un épisode dépressif caractérisé.",
+      "Une apathie d'origine neurologique doit être envisagée.",
+      "Une dépression associée reste possible et doit être évaluée.",
+      "L'analyse du fonctionnement antérieur et des lésions cérébrales peut aider au raisonnement."
+    ],
+    "correct": [
+      2,
+      3,
+      4
+    ],
+    "explanations": [
+      "Une dépression peut être masquée ou s'exprimer principalement par anhédonie ou symptômes somatiques.",
+      "Le diagnostic dépressif nécessite une évaluation de l'ensemble des symptômes et du retentissement.",
+      "La réduction des comportements orientés vers un but avec plaisir préservé lors de la stimulation est évocatrice.",
+      "Apathie et dépression ne sont pas mutuellement exclusives.",
+      "Le caractère post-AVC et le profil exécutif orientent vers une composante fronto-sous-corticale."
+    ]
+  },
+  {
+    "question": "Un homme de 86 ans présente une anémie progressive (Hb 9,1 g/dL), VGM 105 fL, neutrophiles 1,1 G/L et plaquettes 85 G/L. Réticulocytes bas, B12 et folates normaux, bilan thyroïdien normal. Le frottis décrit des neutrophiles hypogranulaires. Quelles propositions sont exactes ?",
+    "options": [
+      "L'association de trois cytopénies confirme le diagnostic sans étude médullaire.",
+      "Une recherche cytogénétique et moléculaire peut contribuer à la classification et au pronostic.",
+      "La concentration normale en vitamine B12 permet d'écarter toutes les causes de macrocytose réversible.",
+      "L'âge et les objectifs de soins doivent être intégrés à la décision d'effectuer une exploration invasive.",
+      "Une néoplasie myélodysplasique est une hypothèse importante."
+    ],
+    "correct": [
+      1,
+      3,
+      4
+    ],
+    "explanations": [
+      "D'autres causes réversibles ou médicamenteuses doivent être exclues ; l'étude médullaire est habituellement nécessaire.",
+      "Ces données complètent la morphologie et la numération dans les classifications contemporaines.",
+      "Alcool, médicaments, cuivre et autres mécanismes restent possibles selon le contexte.",
+      "Le bénéfice attendu de la caractérisation et ses conséquences thérapeutiques guident la décision.",
+      "Les cytopénies multiples, la macrocytose et les anomalies morphologiques orientent vers un défaut de production médullaire."
+    ]
+  },
+  {
+    "question": "Une femme de 83 ans présente un cancer colorectal résécable, un score G8 de 11/17, un ECOG à 1 et une indépendance pour les ADL. Quelles propositions sont exactes ?",
+    "options": [
+      "Les troubles nutritionnels, cognitifs et sociaux peuvent modifier la stratégie oncologique même en l'absence de dépendance pour les ADL.",
+      "La seule mesure de l'âge chronologique suffit à estimer le bénéfice individuel d'un traitement.",
+      "Le G8 anormal justifie d'envisager une évaluation gériatrique approfondie.",
+      "Le G8 à 11 constitue à lui seul une contre-indication à la chirurgie carcinologique.",
+      "Un ECOG à 1 annule la pertinence du G8."
+    ],
+    "correct": [
+      0,
+      2
+    ],
+    "explanations": [
+      "Ils influencent la tolérance, le suivi et les priorités thérapeutiques.",
+      "Il faut intégrer le pronostic tumoral, les comorbidités, la réserve fonctionnelle et les préférences.",
+      "Un score inférieur ou égal à 14 est le seuil usuel de dépistage en oncogériatrie.",
+      "C'est un dépistage de vulnérabilité, non une règle d'exclusion thérapeutique.",
+      "L'ECOG et le G8 explorent des dimensions différentes."
+    ]
+  },
+  {
+    "question": "Une patiente de 91 ans présente une maladie d'Alzheimer légère. À J2 d'une chirurgie, elle est somnolente mais réveillable, donne son âge et sa date de naissance correctement, se trompe sur l'année et le lieu, ne commence pas les mois à l'envers du fait de sa somnolence. L'entourage confirme un changement aigu depuis la veille. Selon le 4AT, quelles propositions sont exactes ?",
+    "options": [
+      "Le changement aigu à lui seul apporte 4 points.",
+      "L'item AMT4 vaut 1 point malgré deux erreurs.",
+      "Un score élevé soutient une suspicion de confusion mais ne remplace pas l'évaluation clinique.",
+      "L'attention non testable liée à la somnolence vaut 2 points.",
+      "Le score final ne peut dépasser 8 en présence d'un TNC préexistant."
+    ],
+    "correct": [
+      0,
+      2,
+      3
+    ],
+    "explanations": [
+      "Le caractère aigu ou fluctuant est coté 4 s'il est présent.",
+      "Deux erreurs ou plus donnent 2 points.",
+      "Le 4AT est un outil de détection ; les facteurs déclenchants restent à rechercher. Référence : NICE CG103.",
+      "L'impossibilité d'effectuer l'épreuve est cotée 2, et non zéro.",
+      "Il peut atteindre 12 indépendamment du diagnostic cognitif préexistant."
+    ]
+  },
+  {
+    "question": "Une femme de 85 ans, traitée depuis dix ans par alprazolam plusieurs fois par jour, n'en reçoit plus depuis son admission il y a 48 h. Elle présente insomnie, tremblements, tachycardie et hallucinations. La température est normale, le bilan initial ne retrouve pas de foyer infectieux. Quelles propositions sont exactes ?",
+    "options": [
+      "Le risque de convulsions doit être pris en compte.",
+      "Un traitement par flumazénil constitue une stratégie de correction du sevrage.",
+      "Une reprise encadrée puis une décroissance individualisée peuvent être nécessaires.",
+      "Un traitement antipsychotique seul corrige spécifiquement le mécanisme de sevrage.",
+      "Le délai est compatible avec un syndrome de sevrage d'une benzodiazépine de demi-vie relativement courte."
+    ],
+    "correct": [
+      0,
+      2,
+      4
+    ],
+    "explanations": [
+      "L'arrêt brutal après usage prolongé peut entraîner un sevrage compliqué.",
+      "Il peut précipiter ou aggraver le sevrage avec risque de convulsions.",
+      "La stratégie dépend des doses habituelles, de la tolérance et de la situation clinique.",
+      "Il ne restaure pas l'activité GABAergique et ne prévient pas à lui seul les convulsions.",
+      "Le sevrage peut débuter rapidement après l'arrêt d'alprazolam."
+    ]
+  },
+  {
+    "question": "Une patiente de 81 ans décrit des vertiges de moins d'une minute en se retournant dans le lit. Dix-Hallpike droit : nystagmus torsionnel à composante verticale supérieure après latence, fatigable. Pas de signe neurologique associé. Quel choix est le plus adapté ?",
+    "options": [
+      "Un diagnostic de vestibulopathie bilatérale fondé sur la brièveté des épisodes.",
+      "Une manœuvre de Lempert ciblant le canal horizontal droit.",
+      "Une manœuvre de repositionnement de type Epley pour canal postérieur droit, après vérification des contre-indications cervicales.",
+      "Un traitement prolongé par antivertigineux comme stratégie curative principale.",
+      "Un test HINTS interprété hors syndrome vestibulaire aigu continu pour exclure un AVC."
+    ],
+    "correct": [
+      2
+    ],
+    "explanations": [
+      "La vestibulopathie bilatérale entraîne surtout instabilité et oscillopsie dynamique.",
+      "Le nystagmus typique ici oriente vers le canal postérieur et non horizontal.",
+      "Le Dix-Hallpike et la direction du nystagmus sont compatibles avec une canalolithiase postérieure droite.",
+      "Il ne repositionne pas les otoconies et peut augmenter la sédation.",
+      "HINTS est conçu pour un syndrome vestibulaire aigu continu et requiert un examen entraîné."
+    ]
+  },
+  {
+    "question": "Une femme de 83 ans présente une obésité abdominale, une masse appendiculaire réduite à la DXA, une force de préhension normale et un test de cinq levers de chaise en 19 secondes sans aide des bras. Elle n'a pas de douleur articulaire significative. Vitesse de marche 1,05 m/s, SPPB 10/12. Selon EWGSOP2, quelles propositions sont exactes ?",
+    "options": [
+      "La force de préhension normale exclut à elle seule une sarcopénie.",
+      "La masse basse associée à la force basse étaye une sarcopénie confirmée.",
+      "Le test de lever de chaise est compatible avec une force musculaire faible.",
+      "L'obésité rend la mesure DXA nécessairement invalide.",
+      "La sarcopénie est nécessairement sévère en présence d'un temps de lever supérieur à 15 secondes."
+    ],
+    "correct": [
+      1,
+      2
+    ],
+    "explanations": [
+      "Les tests de force des membres supérieurs et inférieurs ne sont pas strictement interchangeables.",
+      "Le diagnostic requiert les deux dimensions, après vérification des mesures et des facteurs confondants.",
+      "Un temps supérieur à 15 secondes pour cinq levers est un seuil EWGSOP2 de force basse.",
+      "Elle nécessite une interprétation adaptée mais ne rend pas la mesure intrinsèquement invalide.",
+      "La sévérité EWGSOP2 repose sur une mauvaise performance physique ; les autres mesures fournies ne la démontrent pas."
+    ]
+  },
+  {
+    "question": "Une femme de 87 ans, sans antécédent psychotique, devient méfiante et affirme entendre ses voisins l'insulter. Elle est bien orientée, sans fluctuation attentionnelle. Surdité marquée non appareillée, sommeil altéré, médicaments récemment modifiés. Quelles propositions sont exactes ?",
+    "options": [
+      "L'évaluation de l'audition et des traitements constitue une partie importante du bilan.",
+      "Une psychose d'apparition tardive est un diagnostic d'exclusion à ce stade.",
+      "Une évaluation du danger, de la souffrance et des répercussions fonctionnelles guide la prise en charge.",
+      "L'orientation conservée suffit à exclure tout delirium.",
+      "La présence d'hallucinations auditives suffit à différencier une psychose primaire d'une pathologie neurologique."
+    ],
+    "correct": [
+      0,
+      1,
+      2
+    ],
+    "explanations": [
+      "Une privation sensorielle et des effets iatrogènes peuvent participer aux symptômes.",
+      "Il faut distinguer causes sensorielles, somatiques, médicamenteuses et neurocognitives.",
+      "Le traitement doit être proportionné et tenir compte du risque lié aux psychotropes.",
+      "L'attention, la vigilance et le changement aigu doivent être examinés indépendamment de l'orientation.",
+      "La modalité sensorielle n'est pas diagnostique à elle seule."
+    ]
+  },
+  {
+    "question": "Une résidente de 93 ans présente une perte de substance sacrée, tissu adipeux visible, granulation, décollement des berges et petit îlot de fibrine jaune. Le fond est visible dans son ensemble, sans fascia, muscle, tendon, cartilage ou os exposés ni palpables. Quel classement est le plus approprié ?",
+    "options": [
+      "Stade 2, parce que l'os n'est pas exposé.",
+      "Stade 3, car la perte tissulaire est complète sans exposition des structures profondes spécifiées.",
+      "Escarre non classable, en raison de la présence de toute quantité de fibrine.",
+      "Lésion tissulaire profonde, car la perte de substance est visible.",
+      "Stade 4, car tout décollement constitue une atteinte des muscles."
+    ],
+    "correct": [
+      1
+    ],
+    "explanations": [
+      "Le stade 2 correspond à une perte cutanée partielle sans tissu adipeux visible.",
+      "La fibrine n'empêchant pas de connaître la profondeur et le décollement sont compatibles avec un stade 3.",
+      "La catégorie non classable exige que la profondeur soit masquée par les tissus dévitalisés.",
+      "Cette catégorie désigne notamment une altération pourpre persistante ou une séparation épidermique révélant un fond sombre, pas un stade 3 clairement identifié.",
+      "Le décollement seul ne démontre pas l'exposition ou la palpation des structures profondes."
+    ]
+  },
+  {
+    "question": "Un homme de 86 ans, alité après fracture du bassin, présente une escarre sacrée exsudative colonisée par S. aureus et une entérobactérie à l'écouvillon. Pas de cellulite, de signes systémiques, ni d'arguments d'ostéite ; cicatrisation lente. Quelles propositions sont exactes ?",
+    "options": [
+      "Une irrigation prolongée par antiseptique concentré est nécessaire pour obtenir une culture stérile.",
+      "Des signes locaux nouveaux ou une dégradation clinique imposeraient une réévaluation infectieuse.",
+      "Une culture polymicrobienne justifie à elle seule une couverture antibiotique large jusqu'à fermeture.",
+      "La présence de bactéries sur un prélèvement superficiel ne constitue pas en elle-même une indication d'antibiothérapie systémique.",
+      "Les pressions, le cisaillement, les apports et l'exsudat doivent être réévalués."
+    ],
+    "correct": [
+      1,
+      3,
+      4
+    ],
+    "explanations": [
+      "La stérilisation n'est pas l'objectif de la prise en charge et certains produits peuvent léser les tissus.",
+      "Une plaie colonisée peut devenir infectée au cours de l'évolution.",
+      "L'indication repose notamment sur l'existence d'une infection profonde ou systémique.",
+      "La colonisation est fréquente et doit être distinguée de l'infection clinique.",
+      "Les contraintes locales et la vulnérabilité systémique conditionnent la réparation tissulaire."
+    ]
+  },
+  {
+    "question": "Un homme de 90 ans sous IPP, récemment traité par céphalosporine, présente cinq selles liquides quotidiennes sans laxatif. Recherche de C. difficile : GDH positive, toxines A/B négatives, amplification moléculaire positive. Quelles propositions sont exactes ?",
+    "options": [
+      "Le résultat moléculaire seul ne suffit pas à justifier un traitement chez un patient asymptomatique.",
+      "Une PCR de contrôle négative est indispensable pour déclarer la guérison clinique.",
+      "L'amplification positive documente un gène toxinogène mais ne démontre pas une production détectable de toxine libre.",
+      "La diarrhée récente et l'antibiothérapie renforcent la suspicion clinique.",
+      "GDH positive et toxine négative excluent nécessairement une infection à C. difficile."
+    ],
+    "correct": [
+      0,
+      2,
+      3
+    ],
+    "explanations": [
+      "Le portage peut entraîner une PCR positive sans maladie.",
+      "Le suivi repose principalement sur les symptômes ; la positivité peut persister après guérison.",
+      "La PCR ne distingue pas systématiquement infection active et portage.",
+      "Il faut aussi évaluer les autres causes possibles et la gravité.",
+      "La sensibilité des tests de toxines est imparfaite ; le contexte clinique reste déterminant."
+    ]
+  },
+  {
+    "question": "Un homme de 83 ans, hypertendu, présente une perte visuelle monoculaire brutale indolore depuis 70 minutes. Le fond d'œil retrouve un blanchiment rétinien avec tache rouge cerise. Quelles propositions sont exactes ?",
+    "options": [
+      "Une occlusion de la veine centrale de la rétine est plus probable avec ce fond d'œil.",
+      "Une artérite à cellules géantes doit être considérée selon le contexte clinique.",
+      "Une évaluation urgente dans une filière neurovasculaire et ophtalmologique est justifiée.",
+      "Le bilan vasculaire peut attendre une récupération visuelle complète.",
+      "L'occlusion de l'artère centrale de la rétine est fortement suspectée."
+    ],
+    "correct": [
+      1,
+      2,
+      4
+    ],
+    "explanations": [
+      "Elle se manifeste typiquement par hémorragies rétiniennes et veines dilatées.",
+      "L'âge impose d'évaluer cette cause, notamment si signes d'ischémie ou d'inflammation.",
+      "L'occlusion artérielle rétinienne constitue une urgence ischémique, avec risque embolique associé.",
+      "La prévention d'événements vasculaires ultérieurs nécessite une évaluation sans retard.",
+      "La perte visuelle aiguë et le fond d'œil sont caractéristiques."
+    ]
+  },
+  {
+    "question": "Un homme de 86 ans, insuffisant rénal, est traité par baclofène pour spasticité. Après une infection digestive, sa clairance rénale diminue. Il devient profondément somnolent, hypotonique, avec bradypnée et myoclonies. Quel mécanisme médicamenteux explique le mieux ce tableau ?",
+    "options": [
+      "Une accumulation du baclofène, principalement éliminé par le rein.",
+      "Un sevrage aigu du baclofène.",
+      "Un syndrome malin des neuroleptiques.",
+      "Un syndrome anticholinergique central.",
+      "Une toxicité sérotoninergique."
+    ],
+    "correct": [
+      0
+    ],
+    "explanations": [
+      "La toxicité peut associer dépression neurologique, respiratoire et myoclonies ; une évaluation urgente est nécessaire.",
+      "Le sevrage peut provoquer agitation, hypertonie et hyperthermie, par opposition à l'accumulation décrite.",
+      "Le tableau ne comporte pas la rigidité et l'hyperthermie typiques ; le traitement suspect est différent.",
+      "Le profil neurologique et respiratoire évoque davantage un effet GABAergique.",
+      "Le baclofène agit principalement sur les récepteurs GABA-B ; le tableau n'est pas caractérisé par l'hyperréflexie."
+    ]
+  },
+  {
+    "question": "Un homme de 84 ans présente un infarctus inférieur avec sus-décalage ST, hypotension, turgescence jugulaire, champs pulmonaires clairs et sus-décalage en V4R. Quelles propositions sont exactes ?",
+    "options": [
+      "Une turgescence jugulaire dans ce contexte prouve qu'un diurétique est le premier traitement de l'hypotension.",
+      "Les dérivés nitrés peuvent aggraver l'hypotension en diminuant la précharge.",
+      "Une atteinte du ventricule droit est fortement suspectée.",
+      "Une reperfusion urgente doit être envisagée selon le contexte et les objectifs de soins.",
+      "Le tableau démontre que le ventricule gauche n'est pas atteint."
+    ],
+    "correct": [
+      1,
+      2,
+      3
+    ],
+    "explanations": [
+      "La congestion droite et une précharge fonctionnelle insuffisante peuvent coexister ; les décisions reposent sur l'hémodynamique.",
+      "L'atteinte du ventricule droit est particulièrement sensible à une diminution de remplissage.",
+      "Le sus-décalage dans les dérivations droites et le profil hémodynamique concordent.",
+      "L'âge seul ne supprime pas l'indication de prise en charge spécialisée urgente.",
+      "Une atteinte ventriculaire gauche inférieure est fréquemment associée."
+    ]
+  },
+  {
+    "question": "Un homme de 89 ans avec artériopathie diffuse développe une créatininémie passant de 100 à 165 µmol/L une semaine après introduction d'un IEC, sans hypotension ni déshydratation apparente. Une kaliémie à 5,4 mmol/L est constatée. Quelles propositions sont exactes ?",
+    "options": [
+      "L'augmentation de 65 % est une variation attendue ne nécessitant aucune évaluation.",
+      "Une atteinte rénovasculaire bilatérale ou sur rein fonctionnel unique fait partie des hypothèses.",
+      "Une prise d'AINS récente ou une déplétion méconnue doivent aussi être recherchées.",
+      "Ce tableau établit une néphrite interstitielle immunoallergique à l'IEC.",
+      "Une revascularisation est indiquée automatiquement avant toute caractérisation de l'atteinte rénovasculaire."
+    ],
+    "correct": [
+      1,
+      2
+    ],
+    "explanations": [
+      "Une hausse supérieure à 30 % après introduction impose de rechercher des causes et de revoir le traitement.",
+      "La filtration peut dépendre de l'angiotensine II en cas d'hypoperfusion rénale.",
+      "D'autres facteurs hémodynamiques peuvent expliquer ou aggraver l'atteinte.",
+      "La relation temporelle n'identifie pas un mécanisme immunologique spécifique.",
+      "Les indications sont sélectives, selon la clinique et l'imagerie."
+    ]
+  },
+  {
+    "question": "Un homme de 88 ans atteint de Parkinson présente une PA 162/84 mmHg au décubitus et 124/68 après 3 minutes debout, FC 68 puis 72/min, en l'absence de traitement bradycardisant ; ECG sinusal. Quelles interprétations sont exactes ?",
+    "options": [
+      "Le ratio ΔFC/ΔPAS est voisin de 0,11 battement/min par mmHg.",
+      "Ce ratio bas soutient une composante neurogène sans en constituer une preuve isolée.",
+      "Le retour à une PAS debout supérieure à 120 mmHg élimine l'hypotension orthostatique.",
+      "La chute tensionnelle satisfait même le seuil systolique de 30 mmHg utilisé en cas d'hypertension de décubitus.",
+      "Une hypertension de décubitus peut compliquer la stratégie thérapeutique."
+    ],
+    "correct": [
+      0,
+      1,
+      3,
+      4
+    ],
+    "explanations": [
+      "4 divisé par 38 ≈ 0,105.",
+      "Une réponse chronotrope faible est évocatrice d'un défaut baroréflexe, à confronter à la volémie et aux autres causes.",
+      "Le diagnostic dépend de la variation, pas uniquement de la valeur finale.",
+      "La baisse systolique est de 38 mmHg.",
+      "Les mesures visant à relever la pression debout peuvent majorer la pression en décubitus."
+    ]
+  },
+  {
+    "question": "Une femme de 84 ans, 49 kg, créatininémie stable de 106 µmol/L, prend du dabigatran pour FA non valvulaire. En utilisant Cockcroft-Gault (créatinine en µmol/L, coefficient féminin 1,04), quelles propositions sont exactes ?",
+    "options": [
+      "La clairance calculée est proche de 27 mL/min.",
+      "Une clairance inférieure à 30 mL/min contre-indique le dabigatran chez l'adulte dans cette indication selon le RCP européen.",
+      "Une réévaluation de la fonction rénale et de la stratégie anticoagulante est nécessaire.",
+      "Le DFG CKD-EPI indexé à 1,73 m² peut remplacer sans réserve cette clairance pour juger l'éligibilité au dabigatran.",
+      "L'âge supérieur à 80 ans autorise une dose réduite même si la clairance est inférieure à 30 mL/min."
+    ],
+    "correct": [
+      0,
+      1,
+      2
+    ],
+    "explanations": [
+      "(140 − 84) × 49 × 1,04 / 106 = 26,9 mL/min.",
+      "L'élimination rénale importante explique le risque d'accumulation.",
+      "Le risque embolique reste à traiter par une stratégie adaptée. Référence : RCP européen Pradaxa.",
+      "Le résumé des caractéristiques du dabigatran utilise Cockcroft-Gault.",
+      "La réduction liée à l'âge ne lève pas la contre-indication rénale."
+    ]
+  },
+  {
+    "question": "Une femme de 82 ans décrit des douleurs des ceintures scapulaire et pelvienne, raideur matinale d'une heure et CRP élevée. La mobilisation passive des épaules est douloureuse, la force est conservée lorsque la douleur est contrôlée, CK normales. Quelles propositions sont exactes ?",
+    "options": [
+      "Les CK normales constituent un argument contre la pseudo-polyarthrite rhizomélique.",
+      "Une pseudo-polyarthrite rhizomélique est plausible.",
+      "Une réponse rapide à la corticothérapie suffit à prouver définitivement l'étiologie.",
+      "Une recherche de signes d'artérite à cellules géantes est nécessaire.",
+      "Une élévation de CRP impose de retenir une myopathie inflammatoire en première intention malgré une force conservée."
+    ],
+    "correct": [
+      1,
+      3
+    ],
+    "explanations": [
+      "Cette affection ne correspond pas à une myosite nécrosante et les CK sont habituellement normales.",
+      "La distribution proximale et la raideur inflammatoire sont évocatrices, sans véritable déficit musculaire.",
+      "D'autres maladies inflammatoires ou néoplasiques peuvent aussi s'améliorer sous traitement.",
+      "Les deux affections peuvent être associées et les symptômes visuels nécessitent une prise en charge urgente.",
+      "La CRP est non spécifique et le phénotype mécanique et musculaire guide le diagnostic."
+    ]
+  },
+  {
+    "question": "Un homme de 91 ans présente un AVC sévère avec incapacité temporaire d'exprimer sa volonté. Il a désigné par écrit son ami comme personne de confiance, avec cosignature. Sa fille conteste cette désignation. Quelles affirmations sont exactes au regard de l'article L1111-6 du Code de la santé publique en vigueur en décembre 2026 ?",
+    "options": [
+      "Un proche sans lien familial peut être désigné personne de confiance.",
+      "La personne de confiance rend compte de la volonté du patient.",
+      "Son témoignage prévaut sur les autres témoignages.",
+      "La personne de confiance peut accompagner le patient et l'aider à comprendre ses droits s'il le souhaite.",
+      "La fille dispose d'une priorité juridique automatique en raison de sa filiation."
+    ],
+    "correct": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "explanations": [
+      "La loi permet la désignation d'un parent, d'un proche ou du médecin traitant.",
+      "Sa mission est notamment de témoigner de la volonté du patient lorsqu'il ne peut plus l'exprimer.",
+      "Cette priorité figure explicitement dans l'article L1111-6.",
+      "Le texte issu de la loi du 26 mai 2026 précise notamment cette mission d'accompagnement. Réf. CSP L1111-6, version depuis le 28/05/2026.",
+      "La filiation n'annule pas une désignation valable."
+    ]
+  },
+  {
+    "question": "Une femme de 80 ans présente plusieurs fractures vertébrales de faible énergie ; DFG stable 24 mL/min/1,73 m², PTH 650 ng/L, phosphate élevé et calcémie basse normale. Quelles propositions sont exactes ?",
+    "options": [
+      "L'absence d'hypercalcémie élimine une hyperparathyroïdie secondaire.",
+      "Le T-score permet à lui seul d'identifier le niveau de remodelage osseux.",
+      "Une atteinte osseuse liée à la maladie rénale chronique doit être envisagée.",
+      "Le dénosumab expose au risque d'hypocalcémie sévère en cas de maladie rénale avancée.",
+      "Le choix d'un traitement osseux nécessite de considérer PTH, phosphates, calcium, vitamine D et évolution rénale."
+    ],
+    "correct": [
+      2,
+      3,
+      4
+    ],
+    "explanations": [
+      "La PTH peut augmenter en réponse à une hypocalcémie relative et à la rétention phosphatée.",
+      "La DXA estime la densité mais ne distingue pas les types d'ostéodystrophie rénale.",
+      "Les anomalies du métabolisme phosphocalcique et de la PTH soutiennent une CKD-MBD.",
+      "L'inhibition de la résorption peut provoquer une chute du calcium, notamment en CKD-MBD.",
+      "Ces paramètres influencent la sécurité et le mécanisme de la fragilité."
+    ]
+  },
+  {
+    "question": "Une femme de 89 ans, après fracture du radius consolidée, présente une douleur disproportionnée, allodynie, œdème et asymétrie de température de la main. L'examen confirme douleur à l'effleurement et asymétrie thermique, sans autre cause expliquant mieux les signes. Quelles propositions sont exactes concernant les critères cliniques de Budapest ?",
+    "options": [
+      "Une rééducation exclusivement passive et douloureuse est requise afin de restaurer les amplitudes.",
+      "Le tableau peut satisfaire les critères cliniques de syndrome douloureux régional complexe.",
+      "Les symptômes décrits couvrent au moins trois catégories : sensitive, vasomotrice et sudomotrice/œdème.",
+      "Les signes constatés à l'examen couvrent au moins deux catégories.",
+      "Une scintigraphie osseuse positive est indispensable à la confirmation clinique."
+    ],
+    "correct": [
+      1,
+      2,
+      3
+    ],
+    "explanations": [
+      "Le traitement fonctionnel est graduel, adapté à la tolérance et multidisciplinaire.",
+      "Douleur disproportionnée, symptômes dans trois catégories, signes dans deux et absence de meilleure explication sont requis.",
+      "Ces catégories comprennent respectivement allodynie, asymétrie thermique et œdème.",
+      "L'allodynie et l'asymétrie thermique sont des signes sensitifs et vasomoteurs.",
+      "Le diagnostic de SDRC est clinique ; les examens recherchent surtout d'autres causes."
+    ]
+  },
+  {
+    "question": "Un homme de 79 ans présente une plainte cognitive corroborée par sa conjointe. Neuropsychologie : déficit épisodique objectivé ; il continue de gérer seul ses médicaments, ses finances et ses trajets, au prix d'efforts supplémentaires. PET amyloïde positif. Quelles propositions sont exactes ?",
+    "options": [
+      "Une IRM normale rendrait impossible toute pathologie Alzheimer débutante.",
+      "Le PET amyloïde positif suffit à reclasser le tableau en trouble neurocognitif majeur.",
+      "Le maintien de l'indépendance fonctionnelle est compatible avec un trouble neurocognitif léger.",
+      "Une pathologie amyloïde sous-jacente est possible, sans exclusion de copathologies.",
+      "La présence de stratégies compensatoires rend impossible le diagnostic de trouble neurocognitif léger."
+    ],
+    "correct": [
+      2,
+      3
+    ],
+    "explanations": [
+      "L'atrophie structurelle peut être discrète au début.",
+      "Un biomarqueur ne démontre pas à lui seul une perte d'indépendance.",
+      "Le retentissement sur l'autonomie distingue principalement le trouble léger du majeur.",
+      "La positivité amyloïde ne démontre pas que tous les symptômes lui sont attribuables.",
+      "L'indépendance peut être conservée grâce à des stratégies ou à un effort accru."
+    ]
+  },
+  {
+    "question": "Un homme de 90 ans est hospitalisé après AVC bulbaire. Il n'a pas de toux pendant les essais de déglutition mais présente une voix humide intermittente, une toux volontaire faible et des pneumonies répétées. Quelles propositions sont exactes ?",
+    "options": [
+      "Une inhalation silencieuse peut être en cause.",
+      "L'épaississement systématique de tous les liquides dispense d'évaluer le risque de déshydratation.",
+      "La vidéofluoroscopie permet d'observer la dynamique des différentes phases accessibles de déglutition.",
+      "Une endoscopie de déglutition peut évaluer les sécrétions et le risque de pénétration ou d'aspiration.",
+      "La santé buccodentaire reste importante même si la nutrition est entérale."
+    ],
+    "correct": [
+      0,
+      2,
+      3,
+      4
+    ],
+    "explanations": [
+      "L'absence de réflexe de toux n'exclut pas le passage de liquide ou d'aliments sous les cordes vocales.",
+      "La texture doit être adaptée ; les liquides épaissis peuvent réduire les apports.",
+      "Elle permet notamment de tester certaines compensations sous contrôle.",
+      "La FEES apporte une analyse anatomique et fonctionnelle complémentaire.",
+      "L'aspiration de sécrétions orales colonisées demeure possible."
+    ]
+  },
+  {
+    "question": "Une femme de 87 ans présente une hypokaliémie persistante à 2,8 mmol/L, magnésium 0,38 mmol/L, bicarbonates 31 mmol/L et pertes urinaires de potassium inadaptées. Elle reçoit un IPP au long cours et un diurétique de l'anse. Quelles propositions sont exactes ?",
+    "options": [
+      "Le risque rythmique est augmenté par l'association des deux déficits.",
+      "L'alcalose métabolique et les pertes rénales peuvent être liées au diurétique.",
+      "Le déficit magnésien peut rendre l'hypokaliémie réfractaire à la supplémentation potassique.",
+      "La faible magnésémie permet d'attribuer avec certitude le déficit au seul IPP.",
+      "Le contrôle des deux électrolytes et de l'ECG est pertinent."
+    ],
+    "correct": [
+      0,
+      1,
+      2,
+      4
+    ],
+    "explanations": [
+      "Hypokaliémie et hypomagnésémie favorisent notamment les arythmies ventriculaires.",
+      "Le diurétique augmente la délivrance distale de sodium et peut entraîner une déplétion chlorée.",
+      "La baisse du magnésium intracellulaire favorise les pertes rénales de potassium.",
+      "Plusieurs mécanismes sont possibles, dont le diurétique.",
+      "La correction et la surveillance doivent être adaptées à la gravité et à la fonction rénale."
+    ]
+  },
+  {
+    "question": "Une patiente de 89 ans, alcoolodépendante et dénutrie, a une natrémie de 108 mmol/L probablement présente depuis plusieurs jours. Après correction initiale de l'hypovolémie, elle est à 117 mmol/L en 9 heures avec une diurèse aqueuse abondante. Quelles propositions sont exactes ?",
+    "options": [
+      "La correction d'une hypokaliémie associée ne peut jamais contribuer à la hausse de natrémie.",
+      "Une stratégie de freinage et éventuellement de réabaissement contrôlé de la natrémie peut être discutée en urgence spécialisée.",
+      "L'apparition d'une aquarèse explique une partie du risque de surcorrection.",
+      "La correction a déjà dépassé une limite usuelle de 8 mmol/L sur 24 h chez un patient à haut risque.",
+      "La normalisation rapide de l'examen neurologique garantit l'absence de complication osmotique ultérieure."
+    ],
+    "correct": [
+      1,
+      2,
+      3
+    ],
+    "explanations": [
+      "L'apport de potassium peut participer à l'augmentation de la tonicité et doit être intégré au calcul.",
+      "Soluté glucosé et desmopressine peuvent être utilisés selon le tableau, avec monitorage étroit.",
+      "La disparition du stimulus de sécrétion de vasopressine peut accélérer l'excrétion d'eau libre.",
+      "L'augmentation est de 9 mmol/L et la dénutrition majore le risque de démyélinisation osmotique.",
+      "Les manifestations de démyélinisation peuvent être retardées."
+    ]
+  },
+  {
+    "question": "Une patiente de 85 ans hospitalisée pour pneumonie reçoit une antibiothérapie adaptée. À J4, fièvre persistante, douleur pleurale et épanchement cloisonné. Liquide pleural non purulent : pH 7,14 correctement mesuré, glucose 2,1 mmol/L, LDH 1800 UI/L. Quelles propositions sont exactes ?",
+    "options": [
+      "Une discussion rapide du drainage pleural guidé par l'imagerie est pertinente.",
+      "Une culture négative après antibiothérapie n'exclurait pas une infection pleurale.",
+      "Le pH pleural peut être interprété sans précaution si le prélèvement a été contaminé par un anesthésique local.",
+      "L'absence de pus dispense d'envisager un drainage.",
+      "Le profil est compatible avec un épanchement parapneumonique compliqué."
+    ],
+    "correct": [
+      0,
+      1,
+      4
+    ],
+    "explanations": [
+      "Le contrôle du foyer est important, s'il est accessible et compatible avec la situation clinique.",
+      "Le rendement microbiologique est imparfait et diminue après antibiotiques.",
+      "L'anesthésique peut abaisser artificiellement le pH ; les conditions de prélèvement importent.",
+      "Les épanchements non purulents peuvent nécessiter un drainage selon la biochimie et l'imagerie.",
+      "Le pH inférieur ou égal à 7,20 et le cloisonnement soutiennent cette hypothèse."
+    ]
+  },
+  {
+    "question": "Un homme de 82 ans reçoit du valproate. Il présente une confusion subaiguë avec astérixis, ammoniémie élevée, transaminases normales et concentration totale de valproate dans la zone thérapeutique. Albumine 23 g/L. Quelles propositions sont exactes ?",
+    "options": [
+      "La fraction libre du valproate diminue nécessairement lorsque l'albumine baisse.",
+      "La normalité du bilan hépatique suffit à exclure une hyperammoniémie médicamenteuse.",
+      "Une réévaluation urgente du valproate est justifiée.",
+      "Une encéphalopathie hyperammoniémique liée au valproate reste plausible.",
+      "Le dosage de la fraction libre peut aider à interpréter une concentration totale trompeuse."
+    ],
+    "correct": [
+      2,
+      3,
+      4
+    ],
+    "explanations": [
+      "L'hypoalbuminémie peut augmenter la fraction pharmacologiquement libre.",
+      "La toxicité peut impliquer le cycle de l'urée sans insuffisance hépatocellulaire.",
+      "Le traitement suspect doit être réexaminé en tenant compte de son indication.",
+      "Elle peut survenir sans cytolyse hépatique ni surdosage total manifeste.",
+      "La liaison protéique est variable et la concentration totale peut sous-estimer l'exposition active."
+    ]
+  },
+  {
+    "question": "Une femme de 88 ans avec FA rapide et pneumonie présente une troponine passant de 45 à 210 ng/L (limite 14). Elle ne décrit pas de douleur, l'ECG ne montre pas de modification ischémique, et l'échographie ne retrouve pas de nouvelle anomalie segmentaire. Quelle qualification est la plus rigoureuse avec les informations disponibles ?",
+    "options": [
+      "Lésion myocardique aiguë, avec recherche d'ischémie pour départager infarctus et lésion non ischémique.",
+      "Syndrome coronarien écarté définitivement par l'absence de douleur.",
+      "Infarctus de type 1, car la cinétique dépasse cinq fois la limite supérieure.",
+      "Infarctus de type 2 nécessairement établi par l'association tachycardie et infection.",
+      "Lésion myocardique chronique stable malgré la variation."
+    ],
+    "correct": [
+      0
+    ],
+    "explanations": [
+      "La variation significative documente une lésion aiguë ; les signes d'ischémie conditionnent le diagnostic d'infarctus.",
+      "Les présentations silencieuses ou atypiques sont plus fréquentes chez les personnes âgées. Référence : ESC 2023 SCA.",
+      "Une cinétique ne démontre pas une rupture de plaque.",
+      "Un infarctus exige aussi des arguments d'ischémie myocardique.",
+      "Une hausse dynamique oriente vers une lésion aiguë."
+    ]
+  },
+  {
+    "question": "Un homme de 85 ans, atteint d'un myélome, présente Na 127 mmol/L mesuré par électrode indirecte, glycémie 5,4 mmol/L, osmolalité mesurée 288 mOsm/kg et hyperprotidémie à 125 g/L. Quelle interprétation est prioritaire ?",
+    "options": [
+      "Une hyponatrémie hypertonique liée à une hyperglycémie.",
+      "Une hyponatrémie de dilution par insuffisance cardiaque est confirmée par l'hyperprotidémie.",
+      "Une pseudohyponatrémie est probable ; il faut vérifier le sodium par électrode directe.",
+      "Une hyponatrémie hypotonique par SIADH est démontrée.",
+      "Un traitement par sérum salé hypertonique est indiqué d'emblée à partir du sodium indirect."
+    ],
+    "correct": [
+      2
+    ],
+    "explanations": [
+      "La glycémie est normale.",
+      "Le mécanisme de dilution ne se déduit pas de l'hyperprotidémie.",
+      "L'excès de protéines réduit la fraction aqueuse du plasma et fausse certaines mesures indirectes.",
+      "L'osmolalité mesurée normale et l'hyperprotidémie suggèrent un artefact.",
+      "Il peut être dangereux dans une pseudohyponatrémie sans hypotonie réelle."
+    ]
+  },
+  {
+    "question": "Une femme de 88 ans présente une flexion irréductible de hanche et de genou après plusieurs semaines de décubitus. La limitation passive est identique lors d'une mobilisation lente et rapide, sans réflexes vifs ni clonus. Quelles interprétations sont exactes ?",
+    "options": [
+      "Une injection de toxine botulique est systématiquement efficace sur une rétraction fixée pure.",
+      "Une rétraction musculo-tendineuse ou capsulaire est plausible.",
+      "La stratégie doit tenir compte de la douleur, de la peau, des transferts et du positionnement.",
+      "La spasticité dépendante de la vitesse est démontrée par la seule impossibilité d'extension.",
+      "La mesure de l'amplitude passive dans des conditions reproductibles aide au suivi."
+    ],
+    "correct": [
+      1,
+      2,
+      4
+    ],
+    "explanations": [
+      "Elle traite principalement une hyperactivité musculaire dynamique, non une fibrose fixe.",
+      "Les limitations structurelles peuvent survenir avec l'immobilisation prolongée.",
+      "Le bénéfice fonctionnel guide la rééducation et le choix d'aides.",
+      "La spasticité se caractérise notamment par une résistance augmentant avec la vitesse d'étirement.",
+      "Elle permet de documenter les limitations indépendamment de la force volontaire."
+    ]
+  },
+  {
+    "question": "Une patiente de 89 ans sous warfarine stable reçoit de la rifampicine dans le cadre d'un traitement infectieux prolongé. Après quelques jours, l'INR baisse malgré l'observance. Quelles propositions sont exactes ?",
+    "options": [
+      "Une induction enzymatique augmentant la clairance de la warfarine est plausible.",
+      "Un seul INR mesuré à J1 de l'association permet de fixer la dose définitive.",
+      "Le remplacement par un anticoagulant oral direct résout par principe toute interaction.",
+      "L'arrêt ultérieur de la rifampicine expose à une remontée de l'INR si la dose de warfarine a été augmentée.",
+      "La baisse de l'INR traduit une inhibition immédiate du CYP2C9 par la rifampicine."
+    ],
+    "correct": [
+      0,
+      3
+    ],
+    "explanations": [
+      "L'induction peut réduire l'exposition à l'anticoagulant.",
+      "L'induction s'installe sur plusieurs jours et les ajustements nécessitent des contrôles répétés.",
+      "La rifampicine peut diminuer l'exposition à plusieurs anticoagulants directs via induction enzymatique et P-gp.",
+      "L'induction disparaît progressivement, d'où le besoin de surveillance.",
+      "La rifampicine est principalement inductrice de plusieurs enzymes et transporteurs."
+    ]
+  },
+  {
+    "question": "Une femme de 84 ans décrit une nocturie quatre fois par nuit ; le calendrier rapporte 2 L d'urines sur 24 h, dont 900 mL produits pendant la période nocturne (première miction matinale incluse, dernière miction avant coucher exclue). Résidu post-mictionnel faible. Œdèmes déclives en fin de journée. Quelles propositions sont exactes ?",
+    "options": [
+      "Le relevé prouve une polyurie globale supérieure à 3 L par jour.",
+      "Une prescription de desmopressine est sans risque compte tenu du faible résidu.",
+      "Le volume urinaire nocturne représente 45 % du volume total.",
+      "La redistribution nocturne des œdèmes est un mécanisme plausible.",
+      "Cette proportion répond au seuil usuel de polyurie nocturne chez les plus de 65 ans."
+    ],
+    "correct": [
+      2,
+      3,
+      4
+    ],
+    "explanations": [
+      "Le volume des 24 heures est de 2 L.",
+      "Le risque d'hyponatrémie est important chez la personne âgée, indépendamment du résidu.",
+      "900/2000 = 0,45.",
+      "Le décubitus peut mobiliser le liquide interstitiel et augmenter la diurèse nocturne.",
+      "Une proportion supérieure à 33 % est couramment utilisée."
+    ]
+  }
+]
